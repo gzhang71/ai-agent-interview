@@ -1,0 +1,1 @@
+"""Trading system root package."""
